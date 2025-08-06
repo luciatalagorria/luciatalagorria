@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hola! Soy Lucía Talagorría 👋
+🎓 Estudiante de Desarrollo Web (Jóvenes a Programar -Ceibal).
 
-<!--
-**luciatalagorria/luciatalagorria** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Me apasiona el diseño y la tenología.
 
-Here are some ideas to get you started:
+🎨 También tengo formación en diseño grafico y community management.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tecnologías que manejo
+· JavaScript · HTML · CSS
+
+## Actualmente aprendiendo
+Desarrollo web
+
+## Contacto
+luciatalagorria31@gmail.com
